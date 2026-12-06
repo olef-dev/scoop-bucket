@@ -1,5 +1,5 @@
 {
-  "version": "4.1.1",
+  "version": "4.2.0",
   "description": "Olef Cloud CLI \u2014 scopes, flows, approvals, workspaces and Blueprints on Olef 4.",
   "homepage": "https://olef.dev",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/olef-dev/ocloud/releases/download/v4.1.1/ocloud-x86_64-pc-windows-msvc.zip",
-      "hash": "3c5253109c6bb1283509bf65f21e5ad48cbf840f6b3d0515f2123f475072ce40"
+      "url": "https://github.com/olef-dev/ocloud/releases/download/v4.2.0/ocloud-x86_64-pc-windows-msvc.zip",
+      "hash": "276e5ee57a1cd91a7809970f53434a40fd0849b159f3400a63332a71388f6176"
     }
   },
   "bin": [

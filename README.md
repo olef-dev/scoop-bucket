@@ -1,24 +1,29 @@
-# ShadowDroid Scoop Bucket
+# Olef Scoop bucket
 
-Install ShadowDroid on Windows with Scoop:
+Add the bucket once:
 
 ```powershell
-scoop bucket add andriyo https://github.com/andriyo/scoop-bucket
-scoop install shadowdroid
+scoop bucket add olef https://github.com/olef-dev/scoop-bucket
 ```
 
-ShadowDroid requires Android Platform Tools (`adb`) on PATH:
+Olef CLI for Android (`olef`) connects coding agents to Android apps, emulators and devices. It talks to devices
+through Android Platform Tools (`adb`):
 
 ```powershell
+scoop install olef
 scoop install adb
+olef doctor
 ```
 
-Upgrade later:
+Olef Cloud CLI (`ocloud`) runs agents in cloud workspaces. It doesn't need `olef` or `adb`:
 
 ```powershell
-scoop update shadowdroid
+scoop install ocloud
+ocloud login
 ```
 
-ShadowDroid releases are published from:
+Upgrade later with `scoop update olef` or `scoop update ocloud`.
 
-https://github.com/andriyo/ShadowDroid/releases
+ShadowDroid is now Olef. To switch: `scoop uninstall shadowdroid`, then `scoop install olef`.
+
+Releases: [olef](https://github.com/olef-dev/olef/releases) · [ocloud](https://github.com/olef-dev/ocloud/releases)
